@@ -1,0 +1,61 @@
+:root{--navy:#17364c;--bg:#eef3f7;--line:#aabaca;--green:#1b7f43;--orange:#b85c00;--red:#b3261e;--fs:18px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--navy);font:var(--fs)/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;font-size:var(--fs)}
+header{background:var(--navy);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 16px;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+h1{font-size:26px;margin:0}
+header small{opacity:.85}
+main{max-width:760px;margin:auto;padding:14px 14px calc(30px + env(safe-area-inset-bottom))}
+h2{font-size:26px;margin:14px 0 8px}
+h3{font-size:20px;margin:0 0 8px}
+section{background:#fff;border-radius:14px;padding:15px;margin:14px 0;scroll-margin-top:8px}
+button,select,input,textarea{font:inherit}
+button,select{background:#fff;color:var(--navy);border:1px solid var(--line);border-radius:10px;min-height:52px;padding:8px 6px;cursor:pointer;font-size:20px;-webkit-appearance:none;appearance:none;touch-action:manipulation}
+button:active{background:#dbe6ef}
+button.primary{background:var(--navy);color:#fff;width:100%;margin:6px 0}
+button.primary:active{background:#0f2434}
+select{width:100%;padding:8px 12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M2 2l6 6 6-6' fill='none' stroke='%2317364c' stroke-width='2.5'/%3E%3C/svg%3E") no-repeat right 14px center}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+nav button{font-size:20px;font-weight:700;min-height:85px;padding:8px}
+.field{display:block;margin:8px 0 16px}
+.field>b{display:block;margin-bottom:4px}
+.step{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.step strong{grid-column:1/-1;text-align:center;font-size:30px;line-height:1.3}
+.step button{min-width:0;padding:6px 2px;white-space:nowrap}
+.result{background:var(--navy);color:#fff;text-align:center;padding:16px;border-radius:12px;margin:8px 0}
+.result strong{display:block;font-size:38px;line-height:1.25}
+.result.green{background:var(--green)}.result.orange{background:var(--orange)}.result.red{background:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:1em;margin:8px 0}
+td,th{padding:9px 3px;border-bottom:1px solid #ddd;text-align:right}
+td:first-child,th:first-child{text-align:left}
+td:not(:first-child){font-weight:700}
+label.check{display:block;padding:9px 0}
+input[type=checkbox]{width:28px;height:28px;vertical-align:middle;margin-right:6px}
+small{font-size:.82em}
+input[type=text],textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:18px;margin:6px 0}
+input[type=file]{width:100%;padding:8px 0;font-size:16px}
+.note{color:#596b79}
+.warn{background:#fff3e0;color:#7a3e00;padding:10px;border-radius:10px}
+.warnt{color:var(--red);font-weight:700}
+.jump{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}
+.jump button{min-height:48px;font-size:18px}
+.vrow{border-bottom:2px solid #ddd;padding:8px 0 12px;margin-bottom:8px}
+.vrow h4{font-size:22px;margin:6px 0}
+.vhead{font-size:20px}
+.vprice{font-size:30px;font-weight:700;line-height:1.3;margin:2px 0}
+.vedit{background:#f4f8fb;border-radius:10px;padding:8px 10px;margin-top:8px}
+section h4{font-size:20px;margin:14px 0 4px}
+.tag{display:inline-block;background:#fff3e0;color:var(--orange);border:1px solid var(--orange);border-radius:8px;padding:0 8px;font-size:16px;vertical-align:middle}
+.mrow{border-bottom:1px solid #ddd;padding:8px 0}
+.mbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mbtns button{min-height:48px;padding:6px 14px;font-size:20px;flex:1 1 auto}
+.pick{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:6px 0 12px}
+.pick button{min-height:64px;line-height:1.25;padding:6px}
+.pick .pp{display:block;font-size:15px;font-weight:400;opacity:.85;margin-top:2px}
+button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.result.sticky{position:sticky;top:6px;z-index:5;padding:10px 12px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.result.sticky strong{font-size:38px}
+.vline{border-top:2px solid #ddd;padding:6px 0 10px}
+.vline h4{font-size:22px}
+a{color:#0b5c9e}
+@media(max-width:420px){table{overflow-wrap:anywhere}}
