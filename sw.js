@@ -1,8 +1,8 @@
 /* 清掃管理PRO - オフライン対応。新しい版を出すときは VERSION を変えてください。
  * 通信できるときは最新版を取得し、できないときは保存済みの版を表示します。 */
-const VERSION = '1.5.0-d';
+const VERSION = '1.5.0-d2';
 const CACHE = 'seisouprod-' + VERSION;
-const FILES = ['./', './index.html', './manifest.json', './icon.png', './app.css',
+const FILES = ['./', './index.html', './manifest.json', './app.css',
   './config.js', './store.js', './calc.js', './ui.js', './pages.js', './main.js'];
 
 self.addEventListener('install', e => e.waitUntil(

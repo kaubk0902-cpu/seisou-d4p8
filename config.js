@@ -62,7 +62,7 @@ CP.OLD_VRATES = [
 ];
 
 CP.LISTS = {
-  month: { title: '月次管理', items: ['売上実績', '翌月受注予定', '案件別利益', '外注費・経費', '新規営業10社', '既存先追加提案', '品質確認', '公共入札', '入金確認', '翌月目標'] },
+  month: { title: '月次管理', items: ['売上実績', '翌月受注予定', '案件別利益', '外注費・経費', '既存先追加提案', '品質確認', '入金確認', '翌月目標'] },
   site: { title: '現地調査（共用部）', items: ['廊下・エントランス・踊り場面積', '階段幅・階数・系統', '床材・汚れ', '散水栓・ホース', '電源・排水', 'エレベーター', '駐車・搬入', '住民告知', '必要人工'] },
   vac: { title: '空室清掃の現地確認', items: ['間取り・面積', '水回り', 'エアコン', 'レンジフード', '床・ワックス', '窓・ベランダ', '残置物', '電気・水道', '駐車場', '引渡し日'] },
   ac: { title: '業務用エアコンの現地確認', items: ['型式・台数', '設置高さ', '電源', '汚れ', '洗浄場所・排水', '営業時間', '動作確認', '写真'] },
@@ -80,7 +80,7 @@ CP.defaults = function () {
     order: 0, ratio: 70, labor: 1, mode: 0,
     vacant: 0, vcost: 0, ac: 0, acost: 0, units: 1,
     build: 0, bcost: 0, barea: 100, contacts: 0,
-    checks: {}, menu: CP.MENU_NAMES.map(function (n, i) { return { id: i + 1, name: n, visible: true }; }),
+    checks: {}, menu: CP.MENU_NAMES.map(function (n, i) { return { id: i + 1, name: n, visible: true }; }).slice(0, 6), // 配布用：公共入札・法人営業・経営戦略は除外
     extra: {}, size: 18, own: 95, outs: 30, simrate: 30, simdays: 22,
     // Ver.1.2 追加項目
     plan: CP.TARGETS.slice(), lists: {}, targetMargin: 30, minMargin: 25, outRate: 70, lastBackup: 0,

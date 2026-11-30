@@ -246,7 +246,7 @@
       return '<div class="mrow"><b>' + esc(x.name) + (x.visible ? '' : '（非表示）') + '</b><div class="mbtns">' +
         b('↑', 'move|' + i + '|-1') + b('↓', 'move|' + i + '|1') + b('名前', 'rename|' + i) + b(x.visible ? '隠す' : '表示', 'toggle|' + i) + (x.id > 100 ? b('削除', 'delete|' + i) : '') + '</div></div>';
     }).join('');
-    var ids = Object.keys(CP.LISTS), cur = CP.ui.list, items = CP.getList(cur);
+    var ids = Object.keys(CP.LISTS).filter(function (k) { return ['sales', 'bid', 'bidjob', 'strategy'].indexOf(k) < 0; }), cur = CP.ui.list, items = CP.getList(cur);
     var listSel = '<label class="field"><b>編集するリスト</b><select data-ui="list">' + ids.map(function (id) { return '<option value="' + id + '"' + (id === cur ? ' selected' : '') + '>' + CP.LISTS[id].title + '</option>'; }).join('') + '</select></label>';
     var listRows = items.map(function (t, i) {
       return '<div class="mrow"><b>' + esc(t) + '</b><div class="mbtns">' + b('↑', 'lmove|' + i + '|-1') + b('↓', 'lmove|' + i + '|1') + b('編集', 'ledit|' + i) + b('削除', 'ldel|' + i) + '</div></div>';
